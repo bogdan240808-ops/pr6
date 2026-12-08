@@ -1,0 +1,4 @@
+
+.checkout-form{max-width:600px;margin:20px auto;background:#fff;padding:20px}
+input:valid{border:1px solid green}
+input:invalid:focus{border:1px solid red}
