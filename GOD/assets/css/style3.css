@@ -59,7 +59,6 @@ legend {
     margin-bottom: 0.75rem;
 }
 
-/* Візуальний зворотний зв'язок валідації */
 .form-group input:invalid:focus {
     border-color: red;
     outline: none;
@@ -79,4 +78,11 @@ legend {
 
 .btn-primary:hover {
     background: #0056b3;
+}
+.product-card img {
+    width: 80%;
+    height: 140px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
 }
